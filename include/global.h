@@ -1,0 +1,11 @@
+#ifndef __GLOBAL_H__
+#define __GLOBAL_H__
+
+#include <Arduino.h>
+#include "freertos/FreeRTOS.h"
+#include "freertos/task.h"
+
+extern float glob_temperature;
+extern float glob_humidity;
+extern bool first_valid_scan;
+#endif
